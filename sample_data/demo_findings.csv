@@ -1,0 +1,15 @@
+ip,method,kind,detail,severity,window_start,window_end,score
+203.0.113.201,rule,off_hours_login,successful login at 03:17 local,medium,2026-07-09T03:17:00,2026-07-09T03:17:00,
+203.0.113.201,ml_isolation_forest,anomalous_window,anomaly score 0.1676,medium,2026-07-09T03:17:00,2026-07-09T03:27:00,0.1676
+10.0.1.10,ml_isolation_forest,anomalous_window,anomaly score 0.1251,medium,2026-07-09T06:07:00,2026-07-09T06:17:00,0.1251
+203.0.113.44,ml_isolation_forest,anomalous_window,anomaly score 0.3064,high,2026-07-09T06:47:00,2026-07-09T06:57:00,0.3064
+203.0.113.44,rule,brute_force,5 failed SSH logins within 60s,high,2026-07-09T06:54:00,2026-07-09T06:54:09,
+10.0.3.30,ml_isolation_forest,anomalous_window,anomaly score 0.1139,medium,2026-07-09T07:07:00,2026-07-09T07:17:00,0.1139
+10.0.3.10,ml_isolation_forest,anomalous_window,anomaly score 0.1282,medium,2026-07-09T07:27:00,2026-07-09T07:37:00,0.1282
+10.0.1.30,ml_isolation_forest,anomalous_window,anomaly score 0.1275,medium,2026-07-09T07:27:00,2026-07-09T07:37:00,0.1275
+198.51.100.9,ml_isolation_forest,anomalous_window,anomaly score 0.3246,high,2026-07-09T07:37:00,2026-07-09T07:47:00,0.3246
+198.51.100.9,rule,port_scan,15 distinct ports probed within 30s,high,2026-07-09T07:39:00,2026-07-09T07:39:10,
+10.0.3.20,ml_isolation_forest,anomalous_window,anomaly score 0.0239,medium,2026-07-09T08:07:00,2026-07-09T08:17:00,0.0239
+10.0.1.20,ml_isolation_forest,anomalous_window,anomaly score 0.1877,medium,2026-07-09T08:37:00,2026-07-09T08:47:00,0.1877
+10.0.2.20,ml_isolation_forest,anomalous_window,anomaly score 0.0953,medium,2026-07-09T08:37:00,2026-07-09T08:47:00,0.0953
+10.0.3.30,ml_isolation_forest,anomalous_window,anomaly score 0.0239,medium,2026-07-09T08:47:00,2026-07-09T08:57:00,0.0239
