@@ -1,4 +1,4 @@
-# Sentinel — AI-Assisted Security Log Analyzer
+# Sentinel: AI-Assisted Security Log Analyzer
 
 [![CI](https://github.com/zaid-akroush/sentinel-log-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/zaid-akroush/sentinel-log-analyzer/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
@@ -7,10 +7,10 @@
 A small command-line tool that analyzes SSH authentication and firewall
 logs for suspicious activity using two complementary techniques:
 
-1. **Rule-based heuristics** — sliding-window detectors for brute-force
+1. **Rule-based heuristics**: sliding-window detectors for brute-force
    login attempts, port scans, and off-hours access, the same style of
    logic used by tools like fail2ban.
-2. **Unsupervised anomaly detection** — an Isolation Forest model
+2. **Unsupervised anomaly detection**" an Isolation Forest model
    (`scikit-learn`) trained on engineered traffic features, so it can
    flag unusual behavior that doesn't match a hand-written rule.
 
@@ -21,7 +21,7 @@ cybersecurity use case.
 
 ## Why both approaches?
 
-Rules are precise but brittle — they only catch what they were written
+Rules are precise but brittle. They only catch what they were written
 to catch. The Isolation Forest has no notion of "brute force" or "port
 scan"; it just learns what normal traffic density and diversity looks
 like per time window and flags points that isolate faster than the rest
